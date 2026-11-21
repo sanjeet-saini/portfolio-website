@@ -1,4 +1,5 @@
 import Reveal from "./Reveal";
+import { STAGGER_MS } from "../experiments/config";
 import SectionHead from "./SectionHead";
 import { aiProjects, profile, projects } from "../data/portfolio";
 
@@ -58,7 +59,7 @@ export default function Projects() {
 
         <div className="projects-grid">
           {projects.map((project, i) => (
-            <ProjectCard project={project} delay={(i % 3) * 80} key={project.title} />
+            <ProjectCard project={project} delay={(i % 3) * STAGGER_MS} key={project.title} />
           ))}
         </div>
 
@@ -73,7 +74,7 @@ export default function Projects() {
 
         <div className="projects-grid ai-grid">
           {aiProjects.map((project, i) => (
-            <ProjectCard project={project} delay={i * 80} key={project.title} />
+            <ProjectCard project={project} delay={i * STAGGER_MS} key={project.title} />
           ))}
         </div>
 

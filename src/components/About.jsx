@@ -1,4 +1,5 @@
 import Reveal from "./Reveal";
+import { STAGGER_MS } from "../experiments/config";
 import SectionHead from "./SectionHead";
 import { stats } from "../data/portfolio";
 import { EXPERIMENTS } from "../experiments/config";
@@ -17,7 +18,7 @@ export default function About() {
 
         <div className="stats-grid">
           {stats.map((stat, i) => (
-            <Reveal className="stat" delay={i * 80} key={stat.text}>
+            <Reveal className="stat" delay={i * STAGGER_MS} key={stat.text}>
               <h3>{stat.label}</h3>
               <p>{stat.text}</p>
             </Reveal>

@@ -11,6 +11,7 @@ import Footer from "./components/Footer";
 import { EXPERIMENTS } from "./experiments/config";
 import TiltCards from "./experiments/TiltCards";
 import TechMarquee from "./experiments/TechMarquee";
+import MagneticButtons from "./experiments/MagneticButtons";
 
 export default function App() {
   return (
@@ -29,6 +30,8 @@ export default function App() {
         <Contact />
       </main>
       <Footer />
+      {/* After the page so the buttons it looks for already exist */}
+      {EXPERIMENTS.magnetic && <MagneticButtons />}
     </>
   );
 }
