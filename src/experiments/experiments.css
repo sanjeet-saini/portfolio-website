@@ -6,8 +6,12 @@
 }
 
 .tilt-on .reveal.visible.project-card:hover {
-  transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(-4px);
-  transition: transform 0.12s ease-out, border-color 0.3s ease, box-shadow 0.3s ease;
+  transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(-6px);
+  transition:
+    transform 0.15s ease-out,
+    border-color 0.5s var(--ease-smooth),
+    box-shadow 0.5s var(--ease-smooth),
+    background-color 0.5s var(--ease-smooth);
 }
 
 /* ---------- GSAP heading reveal ---------- */
@@ -26,8 +30,11 @@
 .terminal {
   margin-top: 22px;
   border-radius: var(--radius);
-  border: 1px solid var(--border);
-  background: #0f0f11;
+  border: 1px solid var(--glass-border);
+  background: rgba(12, 12, 14, 0.6);
+  box-shadow: var(--glass-edge), var(--shadow-soft);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
   overflow: hidden;
   font-family: "Cascadia Code", "Consolas", "Courier New", monospace;
 }
