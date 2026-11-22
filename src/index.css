@@ -1033,6 +1033,17 @@ main,
     display: none;
   }
 
+  /* Bigger touch areas for the contact links and the copy button */
+  .contact-list a:not(.resume-btn) {
+    display: inline-block;
+    padding: 8px 0;
+  }
+
+  .copy-btn {
+    min-height: 36px;
+    padding: 8px 14px;
+  }
+
   .hero {
     padding: 34px 0 36px;
   }

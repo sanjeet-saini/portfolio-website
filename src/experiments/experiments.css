@@ -182,12 +182,16 @@
 }
 
 /* ---------- Navbar line that slides to the active link ---------- */
-.fx-nav-slider .nav-links {
-  position: relative;
-}
+/* Desktop only: on phones .nav-links is an absolute dropdown, and making it
+   relative there pushed the menu into the header and made it ~300px tall */
+@media (min-width: 769px) {
+  .fx-nav-slider .nav-links {
+    position: relative;
+  }
 
-.fx-nav-slider .nav-links a.active::after {
-  display: none;
+  .fx-nav-slider .nav-links a.active::after {
+    display: none;
+  }
 }
 
 .nav-slider {
