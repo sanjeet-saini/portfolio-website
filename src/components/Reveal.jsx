@@ -15,7 +15,7 @@ export default function Reveal({ as: Tag = "div", className = "", delay = 0, sty
   return (
     <Tag
       ref={ref}
-      className={`reveal ${visible ? "visible" : ""} ${className}`.trim()}
+      className={`reveal ${visible ? "visible" : ""} ${settled ? "settled" : ""} ${className}`.replace(/\s+/g, " ").trim()}
       style={{
         transitionDelay: visible && !settled && delay ? `${delay}ms` : undefined,
         // Lets child animations (like the project image reveal) wait for the card
