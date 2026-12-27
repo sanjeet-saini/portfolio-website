@@ -655,20 +655,6 @@ a.mini-card:hover {
   border-color: var(--accent-border);
 }
 
-.featured-badge {
-  position: absolute;
-  top: 10px;
-  left: 10px;
-  z-index: 1;
-  padding: 5px 10px;
-  border-radius: 999px;
-  font-size: 0.75rem;
-  font-weight: 800;
-  color: var(--on-accent);
-  background: var(--accent);
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
-}
-
 .project-actions {
   display: flex;
   flex-wrap: wrap;
@@ -697,20 +683,6 @@ a.mini-card:hover {
   border-color: var(--accent-border);
   background: var(--accent-soft);
   transform: translateY(-2px);
-}
-
-.ai-badge {
-  position: absolute;
-  top: 10px;
-  left: 10px;
-  z-index: 1;
-  padding: 5px 10px;
-  border-radius: 999px;
-  font-size: 0.75rem;
-  font-weight: 800;
-  color: var(--text);
-  background: var(--header-bg);
-  border: 1px solid var(--border-strong);
 }
 
 .project-card ul.project-stack {
@@ -779,6 +751,27 @@ a.mini-card:hover {
 
 .projects-grid.ai-grid {
   grid-template-columns: repeat(2, 1fr);
+}
+
+/* Odd number of cards: the last one fills the row, image left and text right */
+@media (min-width: 769px) {
+  .ai-grid .project-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto auto auto 1fr;
+    column-gap: 28px;
+  }
+
+  .ai-grid .project-card:last-child:nth-child(odd) .project-image {
+    grid-row: 1 / -1;
+    margin-bottom: 0;
+    align-self: start;
+  }
+
+  .ai-grid .project-card:last-child:nth-child(odd) .project-actions {
+    align-self: start;
+  }
 }
 
 .more-projects {

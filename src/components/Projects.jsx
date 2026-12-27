@@ -7,12 +7,6 @@ function ProjectCard({ project, delay }) {
   return (
     <Reveal as="article" className={`project-card${project.featured ? " featured" : ""}`} delay={delay}>
       <div className="project-image">
-        {project.featured && <span className="featured-badge">★ Featured</span>}
-        {project.aiAssisted && (
-          <span className="ai-badge" title="Built with AI tools under my direction">
-            🤖 AI-assisted
-          </span>
-        )}
         {project.image ? (
           <img src={project.image} alt={`${project.title} preview`} loading="lazy" />
         ) : (
@@ -74,7 +68,7 @@ export default function Projects() {
 
         <div className="projects-grid ai-grid">
           {aiProjects.map((project, i) => (
-            <ProjectCard project={project} delay={i * STAGGER_MS} key={project.title} />
+            <ProjectCard project={project} delay={(i % 2) * STAGGER_MS} key={project.title} />
           ))}
         </div>
 

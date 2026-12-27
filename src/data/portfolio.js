@@ -9,7 +9,9 @@ export const profile = {
   linkedin: "linkedin.com/in/sanjeet-saini-880b1827a",
   linkedinUrl: "https://www.linkedin.com/in/sanjeet-saini-880b1827a",
   location: "Bahadurgarh, Haryana",
-  photo: "profilepic.jpeg",
+  photo: "profile-pic-2x.webp",
+  // One file per screen density, so the browser never has to shrink a big photo (that made hair look jagged)
+  photoSet: "profile-pic-1x.webp 1x, profile-pic-2x.webp 2x, profile-pic-3x.webp 3x",
   logo: "logo.webp",
   // Rebuild with `npm run resume` after editing resume/resume.html
   resume: "Sanjeet-Saini-Resume.pdf",
@@ -87,7 +89,7 @@ export const projects = [
   {
     title: "ClientFlow CRM – Full Stack",
     featured: true,
-    image: "projectimg/clientflow.png",
+    image: "projectimg/clientflow-v2.webp",
     stack: ["React", "Node.js", "Express", "SQLite", "React Router"],
     text: "A full-stack CRM for managing customers, a sales pipeline and follow-up tasks, with a REST API, a SQLite database and automated tests.",
     points: [
@@ -100,7 +102,7 @@ export const projects = [
   },
   {
     title: "DevTracker",
-    image: "projectimg/tracker.png",
+    image: "projectimg/tracker-v2.webp",
     stack: ["React", "Tailwind CSS", "Chart.js", "Vite"],
     text: "A developer productivity dashboard that tracks daily coding time, tasks and skill growth, with charts and smart tips based on your data.",
     points: [
@@ -113,7 +115,7 @@ export const projects = [
   },
   {
     title: "Smart Portfolio Builder",
-    image: "projectimg/smart-portfoliob.png",
+    image: "projectimg/portfolio-builder-v2.webp",
     stack: ["React", "Vite", "Drag & Drop API", "localStorage"],
     text: "A no-code portfolio generator: fill in a form, see the portfolio update live, rearrange it by dragging, then export it as a ready-to-host HTML file.",
     points: [
@@ -126,7 +128,7 @@ export const projects = [
   },
   {
     title: "Moodify – Music Player",
-    image: "projectimg/mood.png",
+    image: "projectimg/moodify-v2.webp",
     stack: ["JavaScript", "GSAP", "Canvas API", "localStorage"],
     text: "A mood-based music player: type how you feel and it builds a matching playlist, with GSAP animations and mood-coloured particle effects.",
     points: [
@@ -168,8 +170,59 @@ export const projects = [
 // Built with AI tools under my direction; shown in their own section.
 export const aiProjects = [
   {
+    title: "Begum Virtual Boutique",
+    image: "projectimg/begum.webp",
+    stack: ["JavaScript", "Three.js", "CSS", "AI tools"],
+    text: "A fashion store demo you walk through room by room. Dresses hang on a rail and move like real cloth, and each product drops into a shopping bag when you add it.",
+    points: [
+      "4 rooms and 16 products, with swipe, arrow and keyboard navigation",
+      "Size guide, search, filters, cart and a demo checkout",
+      "English, Hindi and Arabic, plus night mode",
+    ],
+    link: "https://sanjeet-saini.github.io/Begum-Virtual-boutique/",
+    code: "https://github.com/sanjeet-saini/Begum-Virtual-boutique",
+  },
+  {
+    title: "Kulhad & Ice",
+    image: "projectimg/kulhad.webp",
+    stack: ["React", "Tailwind CSS", "GSAP", "WebGL", "AI tools"],
+    text: "An iced coffee ordering demo. When you change the flavour, glossy liquid pours down the screen and the whole page changes colour.",
+    points: [
+      "4 flavours you can switch with arrows, keyboard or swipe",
+      "Size, quantity and live price",
+      "Working bag that stays saved after a reload",
+    ],
+    link: "https://sanjeet-saini.github.io/kulhad-and-coffe/",
+    code: "https://github.com/sanjeet-saini/kulhad-and-coffe",
+  },
+  {
+    title: "Aquarium 404 Page",
+    image: "projectimg/aquarium.webp",
+    stack: ["JavaScript", "Three.js", "Rapier Physics", "GLSL", "AI tools"],
+    text: "A 404 page where the browser window is a water tank. The glass digits float, and the water moves when you shake the window or tilt your phone.",
+    points: [
+      "Cursor stirs the water and can pick up and throw the digits",
+      "Fish, crabs and seaweed that react to the movement",
+      "Falls back to a 2D version when WebGL is not available",
+    ],
+    link: "https://sanjeet-saini.github.io/aquarium-404/",
+    code: "https://github.com/sanjeet-saini/aquarium-404",
+  },
+  {
+    title: "Glass Reveal Effect",
+    image: "projectimg/glass-reveal.webp",
+    stack: ["JavaScript", "WebGL", "GLSL", "AI tools"],
+    text: "A landing page where a marble statue sleeps behind 12 frosted glass panes. Hover over a pane and it clears to show gold cracks and blue crystal flowers.",
+    points: [
+      "When every pane is open, the glass flies away in 3D",
+      "Brand name appears behind the statue’s head",
+      "Reveal idea inspired by @studio.putto",
+    ],
+    link: "https://sanjeet-saini.github.io/glass-reveal-effect/",
+    code: "https://github.com/sanjeet-saini/glass-reveal-effect",
+  },
+  {
     title: "Ember & Oak Restaurant",
-    aiAssisted: true,
     image: "projectimg/ember.png",
     stack: ["JavaScript", "Canvas API", "CSS", "AI tools"],
     text: "A restaurant landing page where a burger builds itself as you scroll. I created the burger video, converted it into image frames, then used AI to build the scroll animation and the page.",
@@ -183,7 +236,6 @@ export const aiProjects = [
   },
   {
     title: "AUREL – Animated Landing Page",
-    aiAssisted: true,
     image: "projectimg/aurel.png",
     stack: ["JavaScript", "GSAP", "SVG", "AI tools"],
     text: "A creative studio landing page built completely with AI from my prompts and design direction, focused on motion and interaction.",
@@ -194,6 +246,19 @@ export const aiProjects = [
     ],
     link: "https://sanjeet-saini.github.io/animated-landing-page/",
     code: "https://github.com/sanjeet-saini/animated-landing-page",
+  },
+  {
+    title: "Santa Is Watching",
+    image: "projectimg/santa.webp",
+    stack: ["JavaScript", "Canvas API", "CSS", "AI tools"],
+    text: "A one-screen Christmas page. Santa peeks up from the bottom and only his eyes move, following your cursor or finger.",
+    points: [
+      "Smooth eye tracking built from separate face and iris layers",
+      "Two layers of canvas snow that drift with a quick cursor move",
+      "Respects the reduced motion setting",
+    ],
+    link: "https://sanjeet-saini.github.io/santa-watching/",
+    code: "https://github.com/sanjeet-saini/santa-watching",
   },
 ];
 

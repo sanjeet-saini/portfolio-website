@@ -143,7 +143,7 @@ export default function Hero() {
           <div className="profile-ring">
             <div className="profile-core">
               <span className="photo-frame">
-                <img src={profile.photo} alt={`${profile.name} profile photo`} />
+                <img src={profile.photo} srcSet={profile.photoSet} alt={`${profile.name} profile photo`} />
                 {intro && (
                   <svg className="frame-line" aria-hidden="true">
                     <rect x="1" y="1" rx="15" ry="15" />

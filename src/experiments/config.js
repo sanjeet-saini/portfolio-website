@@ -1,15 +1,15 @@
 // Trial effects. Set any flag to false to switch that effect off.
 export const EXPERIMENTS = {
-  tilt: true, // 3D tilt on project cards
+  tilt: false, // 3D tilt on project cards
   headingReveal: true, // GSAP word-by-word reveal for section headings
   terminal: true, // Terminal-style "whoami" box in About
   marquee: true, // Scrolling tech stack strip under the hero
   stagger: true, // Cards appear one after another (longer gap + soft scale)
   magnetic: true, // Main buttons pull slightly towards the mouse
-  imageReveal: true, // Project images open like a curtain when they scroll in
+  imageReveal: false, // Project images open like a curtain when they scroll in
   navSlider: true, // Red line under the navbar slides to the active link
   heroIntro: true, // Hero plays a short GSAP intro on load (words rise, photo frame draws)
-  cardRise: true, // Project cards rise in 3D when they scroll into view
+  cardRise: false, // Project cards rise in 3D when they scroll into view
   spotBorder: true, // Red border glow follows the mouse on project cards
 };
 
